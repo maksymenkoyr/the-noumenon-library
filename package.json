@@ -7,6 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "check-short": "tsc --noEmit && npm run lint",
+    "check": "npm run check-short && npm test",
     "test": "vitest run",
     "db:migrate": "node --env-file=.env.local scripts/migrate.mjs",
     "seeds": "node --env-file=.env.local scripts/seeds.mjs",

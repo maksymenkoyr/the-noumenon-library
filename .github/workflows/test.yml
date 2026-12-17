@@ -53,12 +53,8 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - name: Typecheck
-        run: npx tsc --noEmit
-      - name: Lint
-        run: npm run lint
       # Serial by design, not a misconfiguration: vitest.config.ts sets
       # fileParallelism: false because every integration suite shares this one
       # database. The whole run is still only a few seconds.
-      - name: Test
-        run: npm test
+      - name: Typecheck, lint and test
+        run: npm run check

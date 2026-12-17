@@ -1,0 +1,4 @@
+{
+  "check-short": "npm run -s check-short",
+  "check": "NODE_OPTIONS=--no-experimental-webstorage npm run -s check"
+}
